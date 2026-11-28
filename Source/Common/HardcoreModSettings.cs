@@ -152,18 +152,14 @@ namespace HSKMoreHardcore
             if (!value)
             {
                 // Выключить можно сразу; метка recycleWithoutScrapsEverOn остаётся.
-                comp.recycleWithoutScraps = false;
+                comp.SetRecycleWithoutScraps(false);
                 return;
             }
 
             // Включение — только после подтверждения.
             Find.WindowStack.Add(Dialog_MessageBox.CreateConfirmation(
                 "HMH_RecycleWithoutScrapsConfirm".Translate(),
-                () =>
-                {
-                    comp.recycleWithoutScraps = true;
-                    comp.recycleWithoutScrapsEverOn = true;
-                },
+                () => comp.SetRecycleWithoutScraps(true),
                 destructive: true));
         }
     }

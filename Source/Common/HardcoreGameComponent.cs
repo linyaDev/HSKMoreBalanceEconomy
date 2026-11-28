@@ -48,6 +48,16 @@ namespace HSKMoreHardcore
             TechCountDebug.LogProgress();
         }
 
+        // Единственное место, где галочку меняют. Отдельным методом, чтобы мультиплеер
+        // мог отправить переключение всем игрокам одной командой: окно настроек мода
+        // работает вне тика, и прямая запись в поле осталась бы только у нажавшего.
+        public void SetRecycleWithoutScraps(bool on)
+        {
+            recycleWithoutScraps = on;
+            if (on)
+                recycleWithoutScrapsEverOn = true;
+        }
+
         public Dictionary<int, int> FishSpawnTimers => fishSpawnTimers;
 
         // Детерминированный бросок [0,1) для данного экземпляра (thingId) в текущем 3-дневном окне
