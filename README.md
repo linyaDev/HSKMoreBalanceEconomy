@@ -16,7 +16,7 @@
 - Оптовики возят заметно больше железной руды и дерева, добавлены хладокамень и светокамень. Каменные блоки теперь можно продать — оптовикам и другим скупщикам сырья, за полцены.
 - Торговец животными привозит разное сырое мясо и скупает любую еду.
 - Работорговца племён и средневековых фракций можно вызвать по связи. Рабы и пленники продаются вдвое дороже.
-- Тепличный торговец SeedsPlease скупает семена намного дороже остальных.
+- Тепличные торговцы SeedsPlease (караван и орбитальный) убраны из пула торговцев.
 
 ## Гости
 
@@ -105,7 +105,7 @@ Balance overhaul for the Hardcore SK modlist: economy, loot, crafting, trading a
 - Bulk traders carry far more iron ore and wood, plus coldstone and glowstone. Stone blocks can now be sold — to bulk traders and other raw resource buyers, at half price.
 - The animal trader brings assorted raw meat and buys any food.
 - The slaver of tribal and medieval factions can be requested over comms. Slaves and prisoners sell for twice the price.
-- The SeedsPlease greenhouse trader buys seeds for far more than anyone else.
+- The SeedsPlease greenhouse traders (caravan and orbital) are removed from the trader pool.
 
 ### Guests
 - Guests carry more silver, and the higher their faction's tech level, the more.

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<!-- Тепличных торговцев SeedsPlease убираем из пула:
+	     - орбитальный GreenHouseTrader больше не прилетает (вес 0 при выборе корабля);
+	     - караван Caravan_GreenHouseTrader убран из списков караванов фракций, куда его
+	       добавляет SeedsPlease (племена и чужаки), — не приходит сам, нет в сигнальном
+	       костре и в вызове по связи.
+	     Сами дефы остаются, чтобы старые сейвы с этими торговцами грузились. -->
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/TraderKindDef[defName="GreenHouseTrader"]</xpath>
+		<match Class="PatchOperationSequence">
+			<operations>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/TraderKindDef[defName="GreenHouseTrader"]/commonality</xpath>
+					<value><commonality>0</commonality></value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/TraderKindDef[defName="Caravan_GreenHouseTrader"]/commonality</xpath>
+					<value><commonality>0</commonality></value>
+				</li>
+				<li Class="PatchOperationRemove">
+					<xpath>Defs/FactionDef/caravanTraderKinds/li[text()="Caravan_GreenHouseTrader"]</xpath>
+				</li>
+			</operations>
+		</match>
+	</Operation>
+</Patch>
