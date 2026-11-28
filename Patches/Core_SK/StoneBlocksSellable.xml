@@ -4,11 +4,9 @@
 	     торговцы, у которых в товарах есть Extracted, ResourcesRaw или StoneBlocks
 	     (оптовики и другие), цена продажи — половина, правило «каменные блоки» в
 	     Defs/Misc/HardcoreSettings.xml.
-	     Ванильная база тоже: на ней могут сидеть блоки из других модов пака. -->
-	<Operation Class="PatchOperationReplace">
-		<xpath>Defs/ThingDef[@Name="SK_StoneBlocksBase"]/tradeability</xpath>
-		<value><tradeability>All</tradeability></value>
-	</Operation>
+	     Блоки описаны ванильной базой StoneBlocksBase: свой SK_StoneBlocksBase в
+	     Core_SK закомментирован, Core_SK_CoreModule патчит ванильную базу, но
+	     tradeability не трогает. -->
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/ThingDef[@Name="StoneBlocksBase"]/tradeability</xpath>
 		<value><tradeability>All</tradeability></value>
