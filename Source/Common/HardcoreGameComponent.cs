@@ -16,6 +16,14 @@ namespace HSKMoreHardcore
         private int stableRollSeed;
         private int stableRollPeriod = int.MinValue;
 
+        // Разбор одежды Mend & Recycle без лоскутов (RecycleNerf): своё для каждого сейва,
+        // по умолчанию выключено, включается из настроек мода при загруженной игре.
+        public bool recycleWithoutScraps;
+
+        // Метка «в этом сейве разбор без лоскутов хоть раз включали». Снятием галочки
+        // не сбрасывается: по ней сейв потом узнают как сыгранный с этой поблажкой.
+        public bool recycleWithoutScrapsEverOn;
+
         public HardcoreGameComponent(Game game)
         {
         }
@@ -28,6 +36,9 @@ namespace HSKMoreHardcore
 
             Scribe_Values.Look(ref stableRollSeed, "stableRollSeed", 0);
             Scribe_Values.Look(ref stableRollPeriod, "stableRollPeriod", int.MinValue);
+
+            Scribe_Values.Look(ref recycleWithoutScraps, "recycleWithoutScraps", false);
+            Scribe_Values.Look(ref recycleWithoutScrapsEverOn, "recycleWithoutScrapsEverOn", false);
         }
 
         public override void FinalizeInit()

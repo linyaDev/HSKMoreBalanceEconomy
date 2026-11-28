@@ -27,6 +27,10 @@ namespace HSKMoreHardcore
             if (!thing.def.IsApparel)
                 return;
 
+            // В этом сейве включён разбор без лоскутов — отдаём то, что насчитал Mend & Recycle.
+            if (HardcoreGameComponent.Get()?.recycleWithoutScraps == true)
+                return;
+
             // Металлическую одежду не трогаем: разбор отдаёт то, что насчитал сам Mend & Recycle.
             if (IsMetallic(thing))
                 return;

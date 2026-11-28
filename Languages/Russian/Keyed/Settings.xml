@@ -19,4 +19,9 @@
 	<HMH_TechWidget_TipHeader>Текущий уровень по Ignorance Is Bliss: {0}\nПорог перехода: {1}% исследований уровня</HMH_TechWidget_TipHeader>
 	<HMH_TechWidget_TipCum>в зачёте {0}, нужно {1}</HMH_TechWidget_TipCum>
 	<HMH_TechWidget_TipNote>Счётчик накопительный: законченные проекты более высоких уровней тоже идут в зачёт цели.\n\nЛКМ — исследования, ПКМ — перетащить виджет.</HMH_TechWidget_TipNote>
+	<HMH_ApparelSection>Одежда</HMH_ApparelSection>
+	<HMH_RecycleWithoutScraps>Разбор одежды без лоскутов</HMH_RecycleWithoutScraps>
+	<HMH_RecycleWithoutScrapsNoGame>настраивается в загруженной игре</HMH_RecycleWithoutScrapsNoGame>
+	<HMH_RecycleWithoutScrapsTip>Mend and Recycle возвращает обычную ткань и кожу вместо лоскутных. Для игры во льдах, где больше негде взять ткань. Настройка своя для каждого сейва.</HMH_RecycleWithoutScrapsTip>
+	<HMH_RecycleWithoutScrapsConfirm>Одежда с рейдеров будет разбираться в обычную ткань и кожу. Это противоречит самому моду и ломает его баланс. Если ткань нужна не для игры во льдах, лучше играть без этого мода.\n\nВ будущих версиях мода в сейвах, где эта галочка хоть раз была включена, торговцы будут покупать ткань за 0 серебра. Снятие галочки этого не отменит: сейв запоминает, что она включалась.\n\nВключить?</HMH_RecycleWithoutScrapsConfirm>
 </LanguageData>

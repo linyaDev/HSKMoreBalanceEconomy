@@ -19,4 +19,9 @@
 	<HMH_TechWidget_TipHeader>Current level per Ignorance Is Bliss: {0}\nTransition threshold: {1}% of the level's projects</HMH_TechWidget_TipHeader>
 	<HMH_TechWidget_TipCum>counted {0}, need {1}</HMH_TechWidget_TipCum>
 	<HMH_TechWidget_TipNote>The counter is cumulative: finished projects of higher levels also count toward the target.\n\nLMB — research, RMB — drag the widget.</HMH_TechWidget_TipNote>
+	<HMH_ApparelSection>Apparel</HMH_ApparelSection>
+	<HMH_RecycleWithoutScraps>Recycle apparel without scraps</HMH_RecycleWithoutScraps>
+	<HMH_RecycleWithoutScrapsNoGame>set in a loaded game</HMH_RecycleWithoutScrapsNoGame>
+	<HMH_RecycleWithoutScrapsTip>Mend and Recycle gives back regular cloth and leather instead of scraps. Meant for ice sheet games where there is no other source of cloth. Set separately for each save.</HMH_RecycleWithoutScrapsTip>
+	<HMH_RecycleWithoutScrapsConfirm>Raider apparel will be recycled into regular cloth and leather. This goes against the mod itself and breaks its balance. If you don't need cloth for an ice sheet game, you are better off playing without this mod.\n\nIn future versions of the mod, traders will buy cloth for 0 silver in any save where this was ever turned on. Turning it off later will not undo this: the save remembers it was on.\n\nTurn it on?</HMH_RecycleWithoutScrapsConfirm>
 </LanguageData>

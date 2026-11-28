@@ -118,7 +118,53 @@ namespace HSKMoreHardcore
                 ref Settings.nerfEnemyAmmoDrop,
                 "HMH_NerfEnemyAmmoDropTip".Translate());
 
+            // --- Одежда ---
+            list.GapLine();
+            Text.Font = GameFont.Medium;
+            list.Label("HMH_ApparelSection".Translate());
+            Text.Font = GameFont.Small;
+            DrawRecycleWithoutScraps(list);
+
             list.End();
+        }
+
+        // Галочка хранится в сейве (HardcoreGameComponent), поэтому без загруженной
+        // игры её не показываем — только поясняем, где она включается.
+        private static void DrawRecycleWithoutScraps(Listing_Standard list)
+        {
+            var comp = HardcoreGameComponent.Get();
+            if (comp == null)
+            {
+                GUI.color = Color.gray;
+                list.Label("HMH_RecycleWithoutScraps".Translate() + ": "
+                    + "HMH_RecycleWithoutScrapsNoGame".Translate(),
+                    tooltip: "HMH_RecycleWithoutScrapsTip".Translate());
+                GUI.color = Color.white;
+                return;
+            }
+
+            bool value = comp.recycleWithoutScraps;
+            list.CheckboxLabeled("HMH_RecycleWithoutScraps".Translate(), ref value,
+                "HMH_RecycleWithoutScrapsTip".Translate());
+            if (value == comp.recycleWithoutScraps)
+                return;
+
+            if (!value)
+            {
+                // Выключить можно сразу; метка recycleWithoutScrapsEverOn остаётся.
+                comp.recycleWithoutScraps = false;
+                return;
+            }
+
+            // Включение — только после подтверждения.
+            Find.WindowStack.Add(Dialog_MessageBox.CreateConfirmation(
+                "HMH_RecycleWithoutScrapsConfirm".Translate(),
+                () =>
+                {
+                    comp.recycleWithoutScraps = true;
+                    comp.recycleWithoutScrapsEverOn = true;
+                },
+                destructive: true));
         }
     }
 }

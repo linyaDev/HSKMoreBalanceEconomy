@@ -36,7 +36,7 @@
 ## Крафт и ресурсы
 
 - Гильзы: огнестрельному патрону нужна гильза своего класса — пять классов, рецепт открывается тем же исследованием, что и прежняя оружейная деталь.
-- Переработка Mend and Recycle возвращает обрезки: кожаная одежда даёт лоскутную кожу, остальная неметаллическая — лоскутную ткань. Металлическая разбирается как обычно.
+- Переработка Mend and Recycle возвращает обрезки: кожаная одежда даёт лоскутную кожу, остальная неметаллическая — лоскутную ткань. Металлическая разбирается как обычно. Во льдах, где больше негде взять ткань, в настройках мода можно включить для сейва разбор без лоскутов.
 - Мяса с гуманоидов меньше, меньше кожи с рыбы, глубинные залежи беднее.
 - Лоскутная ткань — новый мусорный материал, тканевый аналог лоскутной кожи.
 
@@ -122,7 +122,7 @@ Balance overhaul for the Hardcore SK modlist: economy, loot, crafting, trading a
 ### Crafting and resources
 - Cartridge cases: every firearm round needs a case of its own class — five classes, unlocked by the same research as the weapon part it replaces.
 - Disassembling a gun depends on its condition: an intact one gives back some parts, a battered one only metal.
-- Mend and Recycle returns scraps: leather apparel gives patchleather, other non-metal apparel gives patchcloth. Metal apparel is recycled as usual.
+- Mend and Recycle returns scraps: leather apparel gives patchleather, other non-metal apparel gives patchcloth. Metal apparel is recycled as usual. For ice sheet games with no other source of cloth, the mod settings can turn scraps off for a save.
 - Less meat from humanlikes, less leather from fish, poorer deep deposits.
 - Oil fields do not refill: a deposit you find is pumped dry for good.
 - The forest does not regrow on its own: trees come back far more rarely but live much longer — cut with care, and your own planting will not go to waste (a deliberate balance change, tuned in play). Try a forest start and see for yourself — the woods became much more comfortable to live in.
