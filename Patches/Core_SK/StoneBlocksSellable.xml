@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<!-- Каменные блоки можно продавать: было Buyable (только покупка). Берут их
+	     торговцы, у которых в товарах есть Extracted, ResourcesRaw или StoneBlocks
+	     (оптовики и другие), цена продажи — половина, правило «каменные блоки» в
+	     Defs/Misc/HardcoreSettings.xml.
+	     Ванильная база тоже: на ней могут сидеть блоки из других модов пака. -->
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[@Name="SK_StoneBlocksBase"]/tradeability</xpath>
+		<value><tradeability>All</tradeability></value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[@Name="StoneBlocksBase"]/tradeability</xpath>
+		<value><tradeability>All</tradeability></value>
+	</Operation>
+</Patch>

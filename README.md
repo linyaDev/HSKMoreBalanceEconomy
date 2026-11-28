@@ -13,7 +13,7 @@
 
 - Племенной военный торговец возит FSX и прометеум, скупает патроны и любые луки — раньше эти добавки Combat Extended затирал пак, а луки не брал никто. Племенной оптовик тоже возит FSX.
 - Шаман привозит нейротренажёры навыков и пситренажёры.
-- Оптовики возят заметно больше железной руды и дерева, добавлены хладокамень и светокамень.
+- Оптовики возят заметно больше железной руды и дерева, добавлены хладокамень и светокамень. Каменные блоки теперь можно продать — оптовикам и другим скупщикам сырья, за полцены.
 - Торговец животными привозит разное сырое мясо и скупает любую еду.
 - Тепличный торговец SeedsPlease скупает семена намного дороже остальных.
 
@@ -101,7 +101,7 @@ Balance overhaul for the Hardcore SK modlist: economy, loot, crafting, trading a
 ### Traders
 - The tribal war merchant carries FSX and prometheum and buys ammo and any bows — the Combat Extended additions were being wiped by the pack, and nobody bought bows at all. The tribal bulk goods trader carries FSX too.
 - The shaman brings skill and psycast neurotrainers.
-- Bulk traders carry far more iron ore and wood, plus coldstone and glowstone.
+- Bulk traders carry far more iron ore and wood, plus coldstone and glowstone. Stone blocks can now be sold — to bulk traders and other raw resource buyers, at half price.
 - The animal trader brings assorted raw meat and buys any food.
 - The SeedsPlease greenhouse trader buys seeds for far more than anyone else.
 
