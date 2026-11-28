@@ -27,16 +27,9 @@ namespace HSKMoreHardcore
             if (!thing.def.IsApparel)
                 return;
 
-            // Металл: урезаем каждый ресурс до 10-15% от оригинала
+            // Металлическую одежду не трогаем: разбор отдаёт то, что насчитал сам Mend & Recycle.
             if (IsMetallic(thing))
-            {
-                float mult = Rand.Range(0.10f, 0.15f);
-                for (int i = __result.Count - 1; i >= 0; i--)
-                {
-                    __result[i].stackCount = Mathf.Max(1, Mathf.FloorToInt(__result[i].stackCount * mult));
-                }
                 return;
-            }
 
             var costList = CostListCalculator.CostListAdjusted(thing);
             int totalCost = 0;
