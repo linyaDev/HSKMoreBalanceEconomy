@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<!-- Работорговца племён и средневековых фракций (Caravan_Neolithic_Slaver)
+	     можно вызвать по связи: было requestable=false. Сигнальный костёр
+	     предлагает его и так — он берёт все caravanTraderKinds фракции. -->
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/TraderKindDef[defName="Caravan_Neolithic_Slaver"]/requestable</xpath>
+		<value><requestable>true</requestable></value>
+	</Operation>
+</Patch>
