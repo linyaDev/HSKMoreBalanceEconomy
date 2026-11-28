@@ -27,6 +27,8 @@ namespace HSKMoreHardcore
         // Рождённые в колонии метки не получают и продаются по полной цене.
         public float freeAnimalSellMultiplier = 1f;
         public float tamedAnimalSellMultiplier = 1f;
+        // Люди (рабы и пленники), которых игрок продаёт торговцу. 1 = без изменений.
+        public float humanSellMultiplier = 1f;
         // Предметы искусства (CompArt: скульптуры и т.п.) продаются с этим
         // множителем всем торговцам, кроме торговцев экзотикой (defName
         // содержит Exotic). 1 = без изменений.

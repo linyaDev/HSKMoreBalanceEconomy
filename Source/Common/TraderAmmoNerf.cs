@@ -134,6 +134,14 @@ namespace HSKMoreHardcore
                 if (settings == null)
                     return;
 
+                // Рабы и пленники продаются с множителем humanSellMultiplier
+                if (thing is Pawn human && human.RaceProps != null && human.RaceProps.Humanlike)
+                {
+                    if (settings.humanSellMultiplier != 1f)
+                        __result *= settings.humanSellMultiplier;
+                    return;
+                }
+
                 // Животные не из колонии дешевле при продаже: пришедшие событием
                 // и прирученные вручную. Рождённые в колонии метки не имеют.
                 if (thing is Pawn pawn && pawn.RaceProps != null && pawn.RaceProps.Animal)
