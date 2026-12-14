@@ -134,10 +134,11 @@ namespace HSKMoreHardcore
                 if (settings == null)
                     return;
 
-                // Рабы и пленники продаются с множителем humanSellMultiplier
+                // Рабы и пленники продаются за серебро с множителем humanSellMultiplier.
+                // Стоимость в милости остаётся ванильной.
                 if (thing is Pawn human && human.RaceProps != null && human.RaceProps.Humanlike)
                 {
-                    if (settings.humanSellMultiplier != 1f)
+                    if (TradeSession.TradeCurrency == TradeCurrency.Silver && settings.humanSellMultiplier != 1f)
                         __result *= settings.humanSellMultiplier;
                     return;
                 }

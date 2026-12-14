@@ -15,7 +15,7 @@
 - Шаман привозит нейротренажёры навыков и пситренажёры.
 - Оптовики возят заметно больше железной руды и дерева, добавлены хладокамень и светокамень. Каменные блоки теперь можно продать — оптовикам и другим скупщикам сырья, за полцены.
 - Торговец животными привозит разное сырое мясо и скупает любую еду.
-- Работорговца племён и средневековых фракций можно вызвать по связи. Рабы и пленники продаются вдвое дороже.
+- Работорговца племён и средневековых фракций можно вызвать по связи. Рабы и пленники продаются за серебро вдвое дороже; награда в милости не меняется.
 - Тепличные торговцы SeedsPlease (караван и орбитальный) убраны из пула торговцев.
 
 ## Гости
@@ -104,7 +104,7 @@ Balance overhaul for the Hardcore SK modlist: economy, loot, crafting, trading a
 - The shaman brings skill and psycast neurotrainers.
 - Bulk traders carry far more iron ore and wood, plus coldstone and glowstone. Stone blocks can now be sold — to bulk traders and other raw resource buyers, at half price.
 - The animal trader brings assorted raw meat and buys any food.
-- The slaver of tribal and medieval factions can be requested over comms. Slaves and prisoners sell for twice the price.
+- The slaver of tribal and medieval factions can be requested over comms. Slaves and prisoners sell for twice the silver; royal favor rewards are unchanged.
 - The SeedsPlease greenhouse traders (caravan and orbital) are removed from the trader pool.
 
 ### Guests
