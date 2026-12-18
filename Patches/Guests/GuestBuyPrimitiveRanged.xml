@@ -30,40 +30,53 @@
 			<li>Hospitality (Continued)</li>
 			<li>Hospitality</li>
 		</mods>
-		<match Class="PatchOperationAdd">
-			<xpath>Defs/TraderKindDef[defName="Guest"]/stockGenerators</xpath>
-			<value>
-				<li Class="StockGenerator_BuyTradeTag">
-					<tag>RangedNeolithic</tag>
+		<match Class="PatchOperationSequence">
+			<operations>
+				<li Class="PatchOperationAdd">
+					<xpath>Defs/TraderKindDef[defName="Guest"]/stockGenerators</xpath>
+					<value>
+						<li Class="StockGenerator_BuyTradeTag">
+							<tag>RangedNeolithic</tag>
+						</li>
+						<li Class="StockGenerator_BuySingleDef">
+							<thingDef>Bow_Recurve</thingDef>
+						</li>
+						<li Class="StockGenerator_BuySingleDef">
+							<thingDef>Bow_Compound</thingDef>
+						</li>
+						<li Class="StockGenerator_BuySingleDef">
+							<thingDef>Crossbow</thingDef>
+						</li>
+						<li Class="StockGenerator_BuySingleDef">
+							<thingDef>Arbalest</thingDef>
+						</li>
+						<li Class="StockGenerator_BuySingleDef">
+							<thingDef>Norbal_Scorpion</thingDef>
+						</li>
+						<li Class="StockGenerator_BuySingleDef">
+							<thingDef>Crossbow_Compound</thingDef>
+						</li>
+						<!-- Биотоксиновый шипомёт (Anomaly): tradeTag у него HoraxWeapon,
+						     под WeaponRanged не попадает; по технике — средневековый
+						     арбалет, самое место в этом списке -->
+						<li Class="StockGenerator_BuySingleDef" MayRequire="Ludeon.RimWorld.Anomaly">
+							<thingDef>NerveSpiker</thingDef>
+						</li>
+					</value>
 				</li>
-				<li Class="StockGenerator_BuySingleDef">
-					<thingDef>Bow_Recurve</thingDef>
+				<!-- Vile's Pre-Industrial удаляет NorbalBow_Grape. -->
+				<li Class="PatchOperationFindMod">
+					<mods><li>HMC Vile's Pre-Industrial Overhaul</li></mods>
+					<nomatch Class="PatchOperationAdd">
+						<xpath>Defs/TraderKindDef[defName="Guest"]/stockGenerators</xpath>
+						<value>
+							<li Class="StockGenerator_BuySingleDef">
+								<thingDef>NorbalBow_Grape</thingDef>
+							</li>
+						</value>
+					</nomatch>
 				</li>
-				<li Class="StockGenerator_BuySingleDef">
-					<thingDef>NorbalBow_Grape</thingDef>
-				</li>
-				<li Class="StockGenerator_BuySingleDef">
-					<thingDef>Bow_Compound</thingDef>
-				</li>
-				<li Class="StockGenerator_BuySingleDef">
-					<thingDef>Crossbow</thingDef>
-				</li>
-				<li Class="StockGenerator_BuySingleDef">
-					<thingDef>Arbalest</thingDef>
-				</li>
-				<li Class="StockGenerator_BuySingleDef">
-					<thingDef>Norbal_Scorpion</thingDef>
-				</li>
-				<li Class="StockGenerator_BuySingleDef">
-					<thingDef>Crossbow_Compound</thingDef>
-				</li>
-				<!-- Биотоксиновый шипомёт (Anomaly): tradeTag у него HoraxWeapon,
-				     под WeaponRanged не попадает; по технике — средневековый
-				     арбалет, самое место в этом списке -->
-				<li Class="StockGenerator_BuySingleDef" MayRequire="Ludeon.RimWorld.Anomaly">
-					<thingDef>NerveSpiker</thingDef>
-				</li>
-			</value>
+			</operations>
 		</match>
 	</Operation>
 </Patch>
