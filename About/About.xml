@@ -180,6 +180,7 @@ MEDIEVAL
 		<li>notfood.MendAndRecycle</li>
 		<li>notfood.SeedsPlease</li>
 		<li>DimonSever000.Wiki.Specific</li>
+		<li>skyarkhangel.mineralscanner</li>
 	</loadAfter>
 	<!-- Прежний packageId мода до переименования в HSK More Balance: если
 	     старая копия осталась в папке модов, два комплекта одних и тех же
